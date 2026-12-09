@@ -1,0 +1,442 @@
+@import 'tailwindcss';
+
+/* The design system switches palettes with a class, not the OS setting. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  Thoughtify tokens from the 02 Design system frame.
+  Depth is borders, the scrim, and Boba's 1px marigold ring.
+  Do not add shadows or glows.
+*/
+:root,
+.light {
+  --surface: #fbf6ec;
+  --surface-panel: #f4f1ea;
+  --surface-raised: #fffdf8;
+  --line: #e2dacb;
+  --line-input: #8f877a;
+  --ink: #24221e;
+  --ink-muted: #57534b;
+  --action: #24221e;
+  --on-action: #fbf6ec;
+  --boba: #f6ba48;
+  --boba-label: #8a5a00;
+  --boba-surface: #fff4dc;
+  --boba-ring: #f6ba48;
+  --focus: #24221e;
+  --toast: #24221e;
+  --on-toast: #fbf6ec;
+  --scrim: #24221e52;
+  --sky-dawn-top: #dce7f2;
+  --sky-dawn-mid: #f4e4e2;
+  --sky-dawn-horizon: #fce6c4;
+  --sky-morning-top: #cfe6ee;
+  --sky-morning-mid: #e2eee6;
+  --sky-morning-horizon: #f3f1dc;
+  --sky-midday-top: #a9d2ee;
+  --sky-midday-mid: #cbe4f2;
+  --sky-midday-horizon: #eef3e6;
+  --sky-golden-top: #f6d9a0;
+  --sky-golden-mid: #f3c3a2;
+  --sky-golden-horizon: #ecb9b4;
+  --sky-sunset-top: #f6c57a;
+  --sky-sunset-mid: #f0a486;
+  --sky-sunset-horizon: #dfa0b0;
+  --sky-night-top: #dcd8ec;
+  --sky-night-mid: #e6dce6;
+  --sky-night-horizon: #eedfda;
+  color-scheme: light;
+}
+
+.dark {
+  --surface: #26231f;
+  --surface-panel: #22201c;
+  --surface-raised: #302c27;
+  --line: #4a453c;
+  --line-input: #857e71;
+  --ink: #f3eee3;
+  --ink-muted: #b5af9f;
+  --action: #f3eee3;
+  --on-action: #26231f;
+  --boba: #f6ba48;
+  --boba-label: #f6ba48;
+  --boba-surface: #3a3124;
+  --boba-ring: #f6ba48;
+  --focus: #f3eee3;
+  --toast: #f3eee3;
+  --on-toast: #26231f;
+  --scrim: rgb(0 0 0 / 0.55);
+  --sky-dawn-top: #1d2539;
+  --sky-dawn-mid: #2c3247;
+  --sky-dawn-horizon: #463a40;
+  --sky-morning-top: #1c2733;
+  --sky-morning-mid: #23393a;
+  --sky-morning-horizon: #2e4a44;
+  --sky-midday-top: #16304a;
+  --sky-midday-mid: #1f425e;
+  --sky-midday-horizon: #244658;
+  --sky-golden-top: #2e2434;
+  --sky-golden-mid: #43303a;
+  --sky-golden-horizon: #5a4030;
+  --sky-sunset-top: #261d33;
+  --sky-sunset-mid: #40283a;
+  --sky-sunset-horizon: #5e3a2c;
+  --sky-night-top: #161b2b;
+  --sky-night-mid: #1e2236;
+  --sky-night-horizon: #262638;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-display: 'Rubik', ui-sans-serif, system-ui, sans-serif;
+  --font-text: 'Mulish', ui-sans-serif, system-ui, sans-serif;
+
+  --color-surface: var(--surface);
+  --color-surface-panel: var(--surface-panel);
+  --color-surface-raised: var(--surface-raised);
+  --color-line: var(--line);
+  --color-line-input: var(--line-input);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-action: var(--action);
+  --color-on-action: var(--on-action);
+  --color-boba: var(--boba);
+  --color-boba-label: var(--boba-label);
+  --color-boba-surface: var(--boba-surface);
+  --color-boba-ring: var(--boba-ring);
+  --color-focus: var(--focus);
+  --color-toast: var(--toast);
+  --color-on-toast: var(--on-toast);
+  --color-scrim: var(--scrim);
+
+  --color-sky-dawn-top: var(--sky-dawn-top);
+  --color-sky-dawn-mid: var(--sky-dawn-mid);
+  --color-sky-dawn-horizon: var(--sky-dawn-horizon);
+  --color-sky-morning-top: var(--sky-morning-top);
+  --color-sky-morning-mid: var(--sky-morning-mid);
+  --color-sky-morning-horizon: var(--sky-morning-horizon);
+  --color-sky-midday-top: var(--sky-midday-top);
+  --color-sky-midday-mid: var(--sky-midday-mid);
+  --color-sky-midday-horizon: var(--sky-midday-horizon);
+  --color-sky-golden-top: var(--sky-golden-top);
+  --color-sky-golden-mid: var(--sky-golden-mid);
+  --color-sky-golden-horizon: var(--sky-golden-horizon);
+  --color-sky-sunset-top: var(--sky-sunset-top);
+  --color-sky-sunset-mid: var(--sky-sunset-mid);
+  --color-sky-sunset-horizon: var(--sky-sunset-horizon);
+  --color-sky-night-top: var(--sky-night-top);
+  --color-sky-night-mid: var(--sky-night-mid);
+  --color-sky-night-horizon: var(--sky-night-horizon);
+
+  --color-sky-light-dawn-top: #dce7f2;
+  --color-sky-light-dawn-mid: #f4e4e2;
+  --color-sky-light-dawn-horizon: #fce6c4;
+  --color-sky-light-morning-top: #cfe6ee;
+  --color-sky-light-morning-mid: #e2eee6;
+  --color-sky-light-morning-horizon: #f3f1dc;
+  --color-sky-light-midday-top: #a9d2ee;
+  --color-sky-light-midday-mid: #cbe4f2;
+  --color-sky-light-midday-horizon: #eef3e6;
+  --color-sky-light-golden-top: #f6d9a0;
+  --color-sky-light-golden-mid: #f3c3a2;
+  --color-sky-light-golden-horizon: #ecb9b4;
+  --color-sky-light-sunset-top: #f6c57a;
+  --color-sky-light-sunset-mid: #f0a486;
+  --color-sky-light-sunset-horizon: #dfa0b0;
+  --color-sky-light-night-top: #dcd8ec;
+  --color-sky-light-night-mid: #e6dce6;
+  --color-sky-light-night-horizon: #eedfda;
+
+  --color-sky-dark-dawn-top: #1d2539;
+  --color-sky-dark-dawn-mid: #2c3247;
+  --color-sky-dark-dawn-horizon: #463a40;
+  --color-sky-dark-morning-top: #1c2733;
+  --color-sky-dark-morning-mid: #23393a;
+  --color-sky-dark-morning-horizon: #2e4a44;
+  --color-sky-dark-midday-top: #16304a;
+  --color-sky-dark-midday-mid: #1f425e;
+  --color-sky-dark-midday-horizon: #244658;
+  --color-sky-dark-golden-top: #2e2434;
+  --color-sky-dark-golden-mid: #43303a;
+  --color-sky-dark-golden-horizon: #5a4030;
+  --color-sky-dark-sunset-top: #261d33;
+  --color-sky-dark-sunset-mid: #40283a;
+  --color-sky-dark-sunset-horizon: #5e3a2c;
+  --color-sky-dark-night-top: #161b2b;
+  --color-sky-dark-night-mid: #1e2236;
+  --color-sky-dark-night-horizon: #262638;
+
+  --radius-pill: 999px;
+  --radius-swatch: 10px;
+  --radius-panel: 16px;
+  --radius-sky: 14px;
+}
+
+@utility type-greeting {
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 44px;
+  letter-spacing: 0;
+}
+
+@utility type-title-1 {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 36px;
+  letter-spacing: 0;
+}
+
+@utility type-title-2 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: 0;
+}
+
+@utility type-entry {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0;
+}
+
+@utility type-writing {
+  font-family: var(--font-text);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: 0;
+}
+
+@utility type-body {
+  font-family: var(--font-text);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0;
+}
+
+@utility type-body-strong {
+  font-family: var(--font-text);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: 0;
+}
+
+@utility type-button {
+  font-family: var(--font-text);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 20px;
+  letter-spacing: 0;
+}
+
+@utility type-label {
+  font-family: var(--font-text);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  letter-spacing: 0;
+}
+
+@utility type-caption {
+  font-family: var(--font-text);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0;
+}
+
+@utility type-overline {
+  font-family: var(--font-text);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 16px;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+@utility flow-screen-in {
+  animation: flow-screen-in 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@utility flow-scrim-in {
+  animation: flow-scrim-in 280ms ease-out both;
+}
+
+@utility flow-sheet-in {
+  animation: flow-sheet-in 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@utility flow-chat-in {
+  animation: flow-chat-in 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@utility animate-boba-resting {
+  animation: boba-breathe 3.6s ease-in-out infinite;
+}
+
+@utility animate-boba-listening {
+  animation: boba-breathe 2.4s ease-in-out infinite;
+}
+
+@utility animate-boba-thinking {
+  animation: boba-pulse 1.1s ease-in-out infinite;
+}
+
+@utility flow-thinking-dot {
+  animation: thinking-dot 900ms ease-in-out infinite;
+}
+
+@utility flow-voice-bar {
+  animation: voice-bar 620ms ease-in-out infinite;
+}
+
+@keyframes flow-screen-in {
+  from {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes flow-scrim-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes flow-sheet-in {
+  from {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes flow-chat-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes boba-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.045);
+  }
+}
+
+@keyframes boba-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.06);
+    opacity: 0.92;
+  }
+}
+
+@keyframes thinking-dot {
+  0%,
+  80%,
+  100% {
+    opacity: 0.25;
+    transform: translateY(0);
+  }
+
+  40% {
+    opacity: 1;
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes voice-bar {
+  0%,
+  100% {
+    transform: scaleY(0.45);
+  }
+
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes writing-dot-blink {
+  0%,
+  42% {
+    opacity: 1;
+  }
+
+  50%,
+  92% {
+    opacity: 0.12;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@utility flow-writing-dot {
+  animation: writing-dot-blink 1s ease-in-out infinite;
+}
+
+@layer base {
+  textarea,
+  input {
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--font-text);
+    font-size: 16px;
+    line-height: 24px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+  }
+
+  #root {
+    min-height: 100svh;
+  }
+
+  button {
+    font: inherit;
+  }
+}

@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="96" height="88" viewBox="0 0 96 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Boba" clip-path="url(#clip0_0_14)">
+<path id="Body sky tint" d="M51.2 4.8C73.6 4.8 91.2 19.2 91.2 38.4C91.2 57.6 73.6 72 51.2 72C28.8 72 11.2 57.6 11.2 38.4C11.2 19.2 28.8 4.8 51.2 4.8Z" fill="#F0A486" fill-opacity="0.55"/>
+<path id="Glaze white 30" d="M51.2 4.8C73.6 4.8 91.2 19.2 91.2 38.4C91.2 57.6 73.6 72 51.2 72C28.8 72 11.2 57.6 11.2 38.4C11.2 19.2 28.8 4.8 51.2 4.8Z" fill="white" fill-opacity="0.3"/>
+<path id="Core marigold" d="M51.2 62.4C66.2221 62.4 78.4 52.3712 78.4 40C78.4 27.6288 66.2221 17.6 51.2 17.6C36.1779 17.6 24 27.6288 24 40C24 52.3712 36.1779 62.4 51.2 62.4Z" fill="url(#paint0_radial_0_14)"/>
+<path id="Rim" d="M51.2 4.8C73.6 4.8 91.2 19.2 91.2 38.4C91.2 57.6 73.6 72 51.2 72C28.8 72 11.2 57.6 11.2 38.4C11.2 19.2 28.8 4.8 51.2 4.8Z" stroke-width="1.6" stroke="#24221E" stroke-opacity="0.3"/>
+<path id="Tail pearl large" d="M17.6 81.6C21.1346 81.6 24 78.7346 24 75.2C24 71.6654 21.1346 68.8 17.6 68.8C14.0654 68.8 11.2 71.6654 11.2 75.2C11.2 78.7346 14.0654 81.6 17.6 81.6Z" fill="#F0A486" fill-opacity="0.55" stroke-width="1.6" stroke="#24221E" stroke-opacity="0.3"/>
+<path id="Tail pearl small" d="M7.2 87.6C9.18822 87.6 10.8 85.9882 10.8 84C10.8 82.0118 9.18822 80.4 7.2 80.4C5.21177 80.4 3.6 82.0118 3.6 84C3.6 85.9882 5.21177 87.6 7.2 87.6Z" fill="#F0A486" fill-opacity="0.55" stroke-width="1.6" stroke="#24221E" stroke-opacity="0.3"/>
+<path id="Face" d="M43.2 32.64C44.6138 32.64 45.76 30.9208 45.76 28.8C45.76 26.6792 44.6138 24.96 43.2 24.96C41.7862 24.96 40.64 26.6792 40.64 28.8C40.64 30.9208 41.7862 32.64 43.2 32.64Z" fill="#24221E"/>
+<path id="Face_2" d="M59.2 32.64C60.6138 32.64 61.76 30.9208 61.76 28.8C61.76 26.6792 60.6138 24.96 59.2 24.96C57.7862 24.96 56.64 26.6792 56.64 28.8C56.64 30.9208 57.7862 32.64 59.2 32.64Z" fill="#24221E"/>
+<path id="Face_3" d="M47.2 42.4H55.2" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="#24221E"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_14" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(51.2 40) scale(27.2 22.4)">
+<stop stop-color="#F6BA48" stop-opacity="0.75"/>
+<stop offset="0.6" stop-color="#F6BA48" stop-opacity="0.25"/>
+<stop offset="1" stop-color="#F6BA48" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="clip0_0_14">
+<rect width="96" height="88" fill="white"/>
+</clipPath>
+</defs>
+</svg>

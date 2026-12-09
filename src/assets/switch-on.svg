@@ -1,0 +1,7 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="51" height="31" viewBox="0 0 51 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Switch">
+<path d="M15.5 0.75H35.5C43.6462 0.75 50.25 7.3538 50.25 15.5C50.25 23.6462 43.6462 30.25 35.5 30.25H15.5C7.3538 30.25 0.75 23.6462 0.75 15.5C0.75 7.3538 7.3538 0.75 15.5 0.75Z" fill="#24221E"/>
+<path d="M15.5 0.75H35.5C43.6462 0.75 50.25 7.3538 50.25 15.5C50.25 23.6462 43.6462 30.25 35.5 30.25H15.5C7.3538 30.25 0.75 23.6462 0.75 15.5C0.75 7.3538 7.3538 0.75 15.5 0.75Z" stroke="#24221E" stroke-width="1.5"/>
+<circle id="Knob" cx="37" cy="15.5" r="11" fill="#FBF6EC"/>
+</g>
+</svg>
